@@ -15,20 +15,30 @@
 
 ## 📋 Table of Contents
 
-- [About](#about)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Screenshots](#screenshots)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Variables](#environment-variables)
-- [Usage](#usage)
-- [API Documentation](#api-documentation)
-- [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+- [🧠 Second Brain](#-second-brain)
+  - [📋 Table of Contents](#-table-of-contents)
+  - [🎯 About](#-about)
+    - [Why Second Brain?](#why-second-brain)
+  - [✨ Features](#-features)
+    - [Core Features](#core-features)
+  - [🛠️ Tech Stack](#️-tech-stack)
+    - [Frontend](#frontend)
+    - [Backend](#backend)
+    - [Authentication \& Security](#authentication--security)
+    - [Deployment](#deployment)
+  - [📸 Screenshots](#-screenshots)
+    - [Dashboard](#dashboard)
+    - [Add Content](#add-content)
+    - [Search \& Filter](#search--filter)
+  - [🚀 Getting Started](#-getting-started)
+    - [Prerequisites](#prerequisites)
+    - [Installation](#installation)
+    - [Backend](#backend-1)
+  - [🔑 Environment Variables](#-environment-variables)
+  - [📖 Usage](#-usage)
+  - [🤝 Contributing](#-contributing)
+  - [📄 License](#-license)
+  - [👨‍💻 Author](#-author)
 
 ---
 
@@ -137,3 +147,118 @@ Before you begin, ensure you have the following installed:
 ```bash
 git clone https://github.com/TusharKhadde/second-brain.git
 cd second-brain
+
+2. **Install dependencies**
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+```
+
+### Backend
+
+```bash
+cd backend
+npm install
+```
+
+3. **Configure Environment Variables**
+
+Create a `.env` file inside the `backend` folder and add the following:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+PORT=5000
+```
+
+4. **Start the Backend**
+
+```bash
+cd backend
+npm run dev
+```
+
+5. **Start the Frontend**
+
+```bash
+cd frontend
+npm run dev
+```
+
+6. **Open the application**
+
+Visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🔑 Environment Variables
+
+| Variable | Description |
+|----------|-------------|
+| `MONGO_URI` | MongoDB Atlas connection string |
+| `JWT_SECRET` | Secret key used for JWT authentication |
+| `PORT` | Backend server port |
+
+---
+
+## 📖 Usage
+
+1. Create a new account or log in.
+2. Add notes, links, documents, or tweets.
+3. Organize your content using tags.
+4. Search and filter content instantly.
+5. Share your knowledge collection whenever needed.
+
+
+
+## 🤝 Contributing
+
+Contributions are always welcome!
+
+1. Fork the repository.
+2. Create a feature branch.
+
+```bash
+git checkout -b feature/your-feature
+```
+
+3. Commit your changes.
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push your branch.
+
+```bash
+git push origin feature/your-feature
+```
+
+5. Open a Pull Request.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Tushar Khadde**
+
+- GitHub: https://github.com/TusharKhadde
+- LinkedIn: https://www.linkedin.com/in/tushar-khadde-192618342/
+- Portfolio: https://tushar-mu.vercel.app/
+
+---
+
+⭐ If you found this project useful, don't forget to **star the repository**!
