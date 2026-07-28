@@ -15,20 +15,24 @@
 
 ## 📋 Table of Contents
 
-- [About](#about)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Screenshots](#screenshots)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Variables](#environment-variables)
-- [Usage](#usage)
-- [API Documentation](#api-documentation)
-- [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+- [🧠 Second Brain](#-second-brain)
+  - [📋 Table of Contents](#-table-of-contents)
+  - [🎯 About](#-about)
+    - [Why Second Brain?](#why-second-brain)
+  - [✨ Features](#-features)
+    - [Core Features](#core-features)
+  - [🛠️ Tech Stack](#️-tech-stack)
+    - [Frontend](#frontend)
+    - [Backend](#backend)
+    - [Authentication \& Security](#authentication--security)
+    - [Deployment](#deployment)
+  - [📸 Screenshots](#-screenshots)
+    - [Dashboard](#dashboard)
+    - [Add Content](#add-content)
+    - [Search \& Filter](#search--filter)
+  - [🚀 Getting Started](#-getting-started)
+    - [Prerequisites](#prerequisites)
+    - [Installation](#installation)
 
 ---
 
